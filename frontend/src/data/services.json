@@ -237,7 +237,13 @@
       "Delivered in-house personal data protection training for more than 30 senior executives of the Ho Chi Minh City representative office of a Thai insurance company.",
       "Conducted compliance reviews, drafted internal documentation, and completed regulatory filings for a Japanese-invested real estate company in Ho Chi Minh City employing more than 500 personnel.",
       "Provided a full-suite personal data protection compliance program for a Korean-invested financial services company in Ho Chi Minh City."
-    ]
+    ],
+    "brochure": {
+      "textBefore": "Please find more information about AD Legal’s Personal Data Protection Services ",
+      "linkText": "here",
+      "textAfter": ".",
+      "url": "/data/D%E1%BB%8Bch%20V%E1%BB%A5%20B%E1%BA%A3o%20V%E1%BB%87%20DLCN_EN.pdf"
+    }
   },
 
   {

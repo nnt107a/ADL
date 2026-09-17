@@ -1,0 +1,428 @@
+{"kind":"deck","id":"pr/vvzjws","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"","type":"master","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"subtitle","type":"subtitle","textPreview":"Click to edit Master subtitle style"},{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout2.xml","name":"Title and Content","type":"obj","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"content placeholder 2","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout3.xml","name":"Section Header","type":"secHead","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles"},{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout4.xml","name":"Two Content","type":"twoObj","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"content placeholder 2","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"content placeholder 3","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout5.xml","name":"Comparison","type":"twoTxTwoObj","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles"},{"name":"content placeholder 3","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles"},{"name":"content placeholder 5","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout6.xml","name":"Title Only","type":"titleOnly","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout7.xml","name":"Blank","type":"blank","placeholders":[{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout8.xml","name":"Content with Caption","type":"objTx","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"content placeholder 2","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles"},{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout9.xml","name":"Picture with Caption","type":"picTx","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"picture","type":"picture"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles"},{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout10.xml","name":"Title and Vertical Text","type":"vertTx","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout11.xml","name":"Vertical Title and Text","type":"vertTitleAndTx","placeholders":[{"name":"title","type":"title","textPreview":"Click to edit Master title style"},{"name":"body","type":"body","textPreview":"Click to edit Master text styles | Second level | Third level | Fourth level | Fifth level"},{"name":"dateTime","type":"dateTime","textPreview":"8/31/2026"},{"name":"footer","type":"footer"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"slide","id":"sl/y90nupkv","slide":1,"title":"咨询与合规服务","textShapes":3}
+{"kind":"textbox","id":"sh/65g3298r","slide":1,"name":"TextBox 4","text":"咨询与合规服务\n个人数据保护","textPreview":"咨询与合规服务 | 个人数据保护","textChars":14,"textLines":2,"bbox":[291.29,291.68,697.41,110.4]}
+{"kind":"textbox","id":"sh/ts7md4r2","slide":1,"name":"TextBox 5","text":"为企业提供个人数据治理、保护与法律合规支持的法律解决方案","textPreview":"为企业提供个人数据治理、保护与法律合规支持的法律解决方案","textChars":28,"textLines":1,"bbox":[198,413.55,891.59,28.8]}
+{"kind":"textbox","id":"sh/ul4vaxgb","slide":1,"name":"TextBox 11","text":"主动治理 · 安全运营 · 全面防范法律风险","textPreview":"主动治理 · 安全运营 · 全面防范法律风险","textChars":22,"textLines":1,"bbox":[235.99,493.77,880,30.39]}
+{"kind":"shape","id":"sh/vmdcj2xw","slide":1,"name":"Straight Connector 12","bbox":[315.7,478.8,673,0]}
+{"kind":"image","id":"im/bmxw3ido","slide":1,"name":"Picture 1","bbox":[-15.6,0,1318.8,720]}
+{"kind":"image","id":"im/alovadw3","slide":1,"name":"Picture 7","bbox":[315.7,499.91,14,16]}
+{"kind":"image","id":"im/xofe5sve","slide":1,"name":"Picture 9","bbox":[453.05,-11.39,373.89,373.89]}
+{"kind":"image","id":"im/wn6xcnut","slide":1,"name":"Picture 14","bbox":[1020,28.75,246.49,163.02]}
+{"kind":"notes","id":"nt/y90nupkv","slide":1,"text":""}
+{"kind":"slide","id":"sl/hwbqtkby","slide":2,"title":"个人数据保护合规：迫切要求","textShapes":11}
+{"kind":"textbox","id":"sh/w3i1sfa9","slide":2,"name":"TextBox 6","text":"个人数据保护合规：迫切要求","textPreview":"个人数据保护合规：迫切要求","textChars":13,"textLines":1,"bbox":[55.5,142.52,1225,36.25]}
+{"kind":"shape","id":"sh/r65knqtk","slide":2,"name":"Rounded Rectangle 7","bbox":[55,78.25,435.98,3]}
+{"kind":"textbox","id":"sh/q5wjelsz","slide":2,"name":"TextBox 8","text":"个人数据存在于几乎所有业务活动中：从员工、客户和合作伙伴管理，到营销、业务运营及技术系统运行。","textPreview":"个人数据存在于几乎所有业务活动中：从员工、客户和合作伙伴管理，到营销、业务运营及技术系统运行。","textChars":47,"textLines":1,"bbox":[55,209.37,1170,43.67]}
+{"kind":"textbox","id":"sh/9wnqhczy","slide":2,"name":"TextBox 10","text":"核心信息：个人数据保护不再只是信息技术（IT）部门的问题，而是企业整体治理与合规的重要要求。","textPreview":"核心信息：个人数据保护不再只是信息技术（IT）部门的问题，而是企业整体治理与合规的重要要求。","textChars":46,"textLines":1,"bbox":[131,555.94,1075,43.67]}
+{"kind":"textbox","id":"sh/nu58f2hs","slide":2,"name":"TextBox 12","text":"01. 合规","textPreview":"01. 合规","textChars":6,"textLines":1,"bbox":[134.12,356.7,120.75,19.39]}
+{"kind":"textbox","id":"sh/wjy9sry9","slide":2,"name":"TextBox 13","text":"全面履行与个人数据处理活动相关的法律义务。","textPreview":"全面履行与个人数据处理活动相关的法律义务。","textChars":21,"textLines":1,"bbox":[74,385.7,241,56.55]}
+{"kind":"textbox","id":"sh/ahwrqhgj","slide":2,"name":"TextBox 15","text":"02. 管控","textPreview":"02. 管控","textChars":6,"textLines":1,"bbox":[426.14,356.7,130.72,19.39]}
+{"kind":"textbox","id":"sh/bip8jmho","slide":2,"name":"TextBox 16","text":"清楚掌握组织内正在收集、处理、存储和共享的数据。","textPreview":"清楚掌握组织内正在收集、处理、存储和共享的数据。","textChars":24,"textLines":1,"bbox":[371,385.7,241,56.53]}
+{"kind":"textbox","id":"sh/do3q9szq","slide":2,"name":"TextBox 18","text":"03. 预防","textPreview":"03. 预防","textChars":6,"textLines":1,"bbox":[709.22,356.7,158.55,19.39]}
+{"kind":"textbox","id":"sh/t8byxkn2","slide":2,"name":"TextBox 19","text":"在违规或数据事件发生前识别并尽量降低风险。","textPreview":"在违规或数据事件发生前识别并尽量降低风险。","textChars":21,"textLines":1,"bbox":[668,385.7,241,56.53]}
+{"kind":"textbox","id":"sh/76twva5c","slide":2,"name":"TextBox 21","text":"04. 就绪","textPreview":"04. 就绪","textChars":6,"textLines":1,"bbox":[1021.45,356.7,128.1,19.39]}
+{"kind":"textbox","id":"sh/65kfmpor","slide":2,"name":"TextBox 22","text":"具备必要的记录、流程和机制，以便在需要时说明并证明合规情况。","textPreview":"具备必要的记录、流程和机制，以便在需要时说明并证明合规情况。","textChars":30,"textLines":1,"bbox":[965,385.7,241,56.53]}
+{"kind":"image","id":"im/ypcfi5kf","slide":2,"name":"Picture 1","bbox":[-12,0,1308,795.73]}
+{"kind":"image","id":"im/zqlgral0","slide":2,"name":"Picture 2","bbox":[55,264.7,279,200.53]}
+{"kind":"image","id":"im/0ruxkv2l","slide":2,"name":"Picture 3","bbox":[352,264.7,279,200.53]}
+{"kind":"image","id":"im/ls3yt036","slide":2,"name":"Picture 4","bbox":[649,264.7,279,200.53]}
+{"kind":"image","id":"im/mtwfm5kr","slide":2,"name":"Picture 5","bbox":[946,264.7,279,200.53]}
+{"kind":"image","id":"im/nu5gfalw","slide":2,"name":"Picture 9","bbox":[81.16,563.25,26,26]}
+{"kind":"image","id":"im/xo7il4ne","slide":2,"name":"Picture 11","bbox":[168.5,290.7,52,52]}
+{"kind":"image","id":"im/wnyhczmt","slide":2,"name":"Picture 14","bbox":[465.5,290.7,52,52]}
+{"kind":"image","id":"im/vmp0ju58","slide":2,"name":"Picture 17","bbox":[762.5,290.7,52,52]}
+{"kind":"image","id":"im/algza9on","slide":2,"name":"Picture 20","bbox":[1059.5,290.7,52,52]}
+{"kind":"image","id":"im/5sripona","slide":2,"name":"Picture 23","bbox":[180.5,305.7,28,22]}
+{"kind":"image","id":"im/kry1gjmp","slide":2,"name":"Picture 24","bbox":[477.5,305.7,28,22]}
+{"kind":"image","id":"im/jqp0ne54","slide":2,"name":"Picture 25","bbox":[777.5,305.7,22,22]}
+{"kind":"image","id":"im/ipgze94z","slide":2,"name":"Picture 26","bbox":[1077,305.7,17,22]}
+{"kind":"image","id":"im/tgritonm","slide":2,"name":"Picture 28","bbox":[0,-18.43,188.32,188.32]}
+{"kind":"image","id":"im/sfi1kjm1","slide":2,"name":"Picture 30","bbox":[1020,28.75,246.49,163.02]}
+{"kind":"notes","id":"nt/hwbqtkby","slide":2,"text":""}
+{"kind":"slide","id":"sl/ofy9wn61","slide":3,"title":"企业为何需要 AD Legal？","textShapes":20}
+{"kind":"textbox","id":"sh/n6ls3alk","slide":3,"name":"TextBox 8","text":"企业为何需要 AD Legal？","textPreview":"企业为何需要 AD Legal？","textChars":16,"textLines":1,"bbox":[55,141.58,1225,36.25]}
+{"kind":"shape","id":"sh/n2l4fq98","slide":3,"name":"Rounded Rectangle 9","bbox":[55,78.25,643.19,3]}
+{"kind":"textbox","id":"sh/m1c3mlsn","slide":3,"name":"TextBox 10","text":"数据保护合规不止于发布政策或表单。企业需要建立能够实际运行的合规体系：","textPreview":"数据保护合规不止于发布政策或表单。企业需要建立能够实际运行的合规体系：","textChars":35,"textLines":1,"bbox":[55,225.49,571,64.62]}
+{"kind":"textbox","id":"sh/943mhgre","slide":3,"name":"TextBox 11","text":"AD LEGAL 协助企业：","textPreview":"AD LEGAL 协助企业：","textChars":14,"textLines":1,"bbox":[799.56,246.55,525,19.39]}
+{"kind":"textbox","id":"sh/83ulovat","slide":3,"name":"TextBox 12","text":"• 数据收集活动与处理流程","textPreview":"• 数据收集活动与处理流程","textChars":13,"textLines":1,"bbox":[78,351.68,517,19.62]}
+{"kind":"textbox","id":"sh/v6l4jq94","slide":3,"name":"TextBox 13","text":"• 相关方的权利与义务","textPreview":"• 相关方的权利与义务","textChars":11,"textLines":1,"bbox":[78,385.22,517,19.62]}
+{"kind":"textbox","id":"sh/a5c3ql8z","slide":3,"name":"TextBox 14","text":"• 内部流程、控制与权限管理机制","textPreview":"• 内部流程、控制与权限管理机制","textChars":16,"textLines":1,"bbox":[78,421.09,517,19.62]}
+{"kind":"textbox","id":"sh/x8nml0ra","slide":3,"name":"TextBox 15","text":"• 与客户、员工及合作伙伴的关系","textPreview":"• 与客户、员工及合作伙伴的关系","textChars":16,"textLines":1,"bbox":[78,454.47,517,19.62]}
+{"kind":"textbox","id":"sh/w7ulsvqp","slide":3,"name":"TextBox 16","text":"• 对数据处理第三方的管理（供应商/合作伙伴）","textPreview":"• 对数据处理第三方的管理（供应商/合作伙伴）","textChars":23,"textLines":1,"bbox":[78,489.96,517,19.62]}
+{"kind":"textbox","id":"sh/ja54na9g","slide":3,"name":"TextBox 17","text":"• 数据处理影响评估（DPIA）文件","textPreview":"• 数据处理影响评估（DPIA）文件","textChars":18,"textLines":1,"bbox":[78,522.98,517,19.62]}
+{"kind":"textbox","id":"sh/i9w3u58v","slide":3,"name":"TextBox 18","text":"• 跨境个人数据传输","textPreview":"• 跨境个人数据传输","textChars":10,"textLines":1,"bbox":[78,559.27,517,19.62]}
+{"kind":"textbox","id":"sh/e10f2twf","slide":3,"name":"TextBox 19","text":"• 数据事件应对机制与处理流程","textPreview":"• 数据事件应对机制与处理流程","textChars":15,"textLines":1,"bbox":[78,592.07,517,19.62]}
+{"kind":"textbox","id":"sh/14ryd8fq","slide":3,"name":"TextBox 22","text":"准确理解现行法律义务","textPreview":"准确理解现行法律义务","textChars":10,"textLines":1,"bbox":[776.47,289.56,270,20.92]}
+{"kind":"textbox","id":"sh/sfix03y9","slide":3,"name":"TextBox 25","text":"准确评估企业实际运营情况","textPreview":"准确评估企业实际运营情况","textChars":12,"textLines":1,"bbox":[781.03,366.78,328.4,20.92]}
+{"kind":"textbox","id":"sh/batgjixs","slide":3,"name":"TextBox 28","text":"识别并控制关键风险","textPreview":"识别并控制关键风险","textChars":9,"textLines":1,"bbox":[778.47,444.01,313,20.92]}
+{"kind":"textbox","id":"sh/z2d07mh4","slide":3,"name":"TextBox 31","text":"制定适当的解决方案与政策","textPreview":"制定适当的解决方案与政策","textChars":12,"textLines":1,"bbox":[778.47,521.04,288.99,20.92]}
+{"kind":"textbox","id":"sh/czmhc7id","slide":3,"name":"TextBox 34","text":"建立可实际运行的合规体系","textPreview":"建立可实际运行的合规体系","textChars":12,"textLines":1,"bbox":[786.48,594.91,355,20.92]}
+{"kind":"textbox","id":"sh/ax4zax0n","slide":3,"name":"Rectangle: Rounded Corners 36","text":"步骤 01","textPreview":"步骤 01","textChars":5,"textLines":1,"bbox":[696.78,288,72.37,24.98]}
+{"kind":"textbox","id":"sh/wv61obyx","slide":3,"name":"Rectangle: Rounded Corners 38","text":"步骤 02","textPreview":"步骤 02","textChars":5,"textLines":1,"bbox":[699.35,365.24,72.37,24.98]}
+{"kind":"textbox","id":"sh/po3ilcvm","slide":3,"name":"Rectangle: Rounded Corners 40","text":"步骤 03","textPreview":"步骤 03","textChars":5,"textLines":1,"bbox":[696.57,442.45,72.37,24.98]}
+{"kind":"textbox","id":"sh/32l0j2dw","slide":3,"name":"Rectangle: Rounded Corners 42","text":"步骤 04","textPreview":"步骤 04","textChars":5,"textLines":1,"bbox":[696.57,520.1,72.37,24.98]}
+{"kind":"image","id":"im/by5or6lo","slide":3,"name":"Picture 1","bbox":[-14.67,0,1309.33,721.16]}
+{"kind":"image","id":"im/axwny143","slide":3,"name":"Picture 2","bbox":[55,328,571,317.51]}
+{"kind":"image","id":"im/x076tg3u","slide":3,"name":"Picture 3","bbox":[654,225.49,580.89,420.39]}
+{"kind":"image","id":"im/czep0bm9","slide":3,"name":"Picture 4","bbox":[680.44,278.56,532,42.92]}
+{"kind":"image","id":"im/vu9o3ql8","slide":3,"name":"Picture 5","bbox":[680.44,355.78,532,42.92]}
+{"kind":"image","id":"im/ut07a54n","slide":3,"name":"Picture 6","bbox":[680.44,433.01,532,42.92]}
+{"kind":"image","id":"im/sfal4n25","slide":3,"name":"Picture 7","bbox":[680.44,510.04,532,42.92]}
+{"kind":"image","id":"im/tgjmxsjq","slide":3,"name":"Picture 20","bbox":[777.33,243.68,27.11,24.4]}
+{"kind":"image","id":"im/6ds32xkz","slide":3,"name":"Picture 26","bbox":[950.03,401.08,16.97,22.62]}
+{"kind":"image","id":"im/re14vi1k","slide":3,"name":"Picture 29","bbox":[951.97,479.51,18.01,24.02]}
+{"kind":"image","id":"im/g3ul8721","slide":3,"name":"Picture 32","bbox":[952.09,555.65,16.97,22.62]}
+{"kind":"image","id":"im/143m1cjm","slide":3,"name":"Picture 33","bbox":[756.48,597.36,16,16]}
+{"kind":"image","id":"im/ehc36xkv","slide":3,"name":"Picture 44","bbox":[0,-18.43,188.32,188.32]}
+{"kind":"image","id":"im/f2l4z21g","slide":3,"name":"Picture 46","bbox":[1020,28.75,246.49,163.02]}
+{"kind":"image","id":"im/o7ulw72d","slide":3,"name":"Picture 48","bbox":[950.03,330.81,16.97,22.62]}
+{"kind":"notes","id":"nt/ofy9wn61","slide":3,"text":""}
+{"kind":"slide","id":"sl/jyx0ra1s","slide":4,"title":"AD Legal 的个人数据保护服务","textShapes":12}
+{"kind":"textbox","id":"sh/3ihk3et8","slide":4,"name":"TextBox 7","text":"AD Legal 的个人数据保护服务","textPreview":"AD Legal 的个人数据保护服务","textChars":18,"textLines":1,"bbox":[55,147.87,1225,36.25]}
+{"kind":"shape","id":"sh/ih8ju9sn","slide":4,"name":"Rounded Rectangle 8","bbox":[55,78.25,525.89,3]}
+{"kind":"textbox","id":"sh/kbm987y5","slide":4,"name":"TextBox 9","text":"AD Legal 提供全面解决方案，支持企业建立并持续维护合规体系。","textPreview":"AD Legal 提供全面解决方案，支持企业建立并持续维护合规体系。","textChars":34,"textLines":1,"bbox":[55,225.97,1170,22.13]}
+{"kind":"textbox","id":"sh/5cva1cfq","slide":4,"name":"TextBox 10","text":"评估数据处理现状，识别法律缺口，并提出最佳整改路线。","textPreview":"评估数据处理现状，识别法律缺口，并提出最佳整改路线。","textChars":26,"textLines":1,"bbox":[76,386.77,336,56.55]}
+{"kind":"textbox","id":"sh/i94r6xgz","slide":4,"name":"TextBox 11","text":"制定与实际运营相匹配的政策、规章及合同条款体系。","textPreview":"制定与实际运营相匹配的政策、规章及合同条款体系。","textChars":24,"textLines":1,"bbox":[472,386.77,336,56.55]}
+{"kind":"textbox","id":"sh/jadsz2xk","slide":4,"name":"TextBox 12","text":"起草并实施数据处理影响评估（DPIA）及跨境数据传输文件。","textPreview":"起草并实施数据处理影响评估（DPIA）及跨境数据传输文件。","textChars":29,"textLines":1,"bbox":[868,386.77,336,56.55]}
+{"kind":"textbox","id":"sh/w72947yt","slide":4,"name":"TextBox 13","text":"根据企业需要，提供专职数据保护职能所需的人员与支持服务。","textPreview":"根据企业需要，提供专职数据保护职能所需的人员与支持服务。","textChars":28,"textLines":1,"bbox":[76,551.3,336,56.55]}
+{"kind":"textbox","id":"sh/x8vaxsfe","slide":4,"name":"TextBox 14","text":"提升全体管理人员和员工的意识、专业能力及实际情境处理能力。","textPreview":"提升全体管理人员和员工的意识、专业能力及实际情境处理能力。","textChars":29,"textLines":1,"bbox":[472,551.3,336,56.55]}
+{"kind":"textbox","id":"sh/v6tsv2xo","slide":4,"name":"TextBox 16","text":"合规审查与评估","textPreview":"合规审查与评估","textChars":7,"textLines":1,"bbox":[124,349.02,230.64,19.62]}
+{"kind":"textbox","id":"sh/h4fa9wfy","slide":4,"name":"TextBox 18","text":"流程起草与标准化","textPreview":"流程起草与标准化","textChars":8,"textLines":1,"bbox":[520,349.02,239.42,19.5]}
+{"kind":"textbox","id":"sh/oz29krqh","slide":4,"name":"TextBox 20","text":"法律程序实施","textPreview":"法律程序实施","textChars":6,"textLines":1,"bbox":[916,349.02,214.67,19.62]}
+{"kind":"textbox","id":"sh/2xkrih8b","slide":4,"name":"TextBox 22","text":"外包 DPO（数据保护官）","textPreview":"外包 DPO（数据保护官）","textChars":13,"textLines":1,"bbox":[124,513.55,300.94,19.5]}
+{"kind":"textbox","id":"sh/gv29g7q5","slide":4,"name":"TextBox 24","text":"个人数据保护培训","textPreview":"个人数据保护培训","textChars":8,"textLines":1,"bbox":[520,513.55,260.51,19.5]}
+{"kind":"image","id":"im/w7u9kj25","slide":4,"name":"Picture 1","bbox":[-11.56,0,1309.33,720]}
+{"kind":"image","id":"im/x83qdojq","slide":4,"name":"Picture 2","bbox":[55,317.77,378,146.53]}
+{"kind":"image","id":"im/q9876pkv","slide":4,"name":"Picture 3","bbox":[451,317.77,378,146.53]}
+{"kind":"image","id":"im/bah8zulg","slide":4,"name":"Picture 4","bbox":[847,317.77,378,146.53]}
+{"kind":"image","id":"im/tona5s3y","slide":4,"name":"Picture 5","bbox":[55,482.3,378,146.53]}
+{"kind":"image","id":"im/s3etcnmd","slide":4,"name":"Picture 6","bbox":[451,482.3,378,146.53]}
+{"kind":"image","id":"im/725s3il8","slide":4,"name":"Picture 15","bbox":[76,340.77,36,36]}
+{"kind":"image","id":"im/61wbax4n","slide":4,"name":"Picture 17","bbox":[472,340.77,36,36]}
+{"kind":"image","id":"im/hs7u9c3a","slide":4,"name":"Picture 19","bbox":[868,340.77,36,36]}
+{"kind":"image","id":"im/grytg7mp","slide":4,"name":"Picture 21","bbox":[76,505.3,36,36]}
+{"kind":"image","id":"im/fqps72l4","slide":4,"name":"Picture 23","bbox":[472,505.3,36,36]}
+{"kind":"image","id":"im/upwbex4j","slide":4,"name":"Picture 26","bbox":[0,-18.43,188.32,188.32]}
+{"kind":"image","id":"im/xw3ax8nq","slide":4,"name":"Picture 28","bbox":[1020,28.75,246.49,163.02]}
+{"kind":"notes","id":"nt/jyx0ra1s","slide":4,"text":""}
+{"kind":"slide","id":"sl/i107q5of","slide":5,"title":"01. 合规审查与评估","textShapes":28}
+{"kind":"textbox","id":"sh/n6dcr65o","slide":5,"name":"TextBox 7","text":"01. 合规审查与评估","textPreview":"01. 合规审查与评估","textChars":11,"textLines":1,"bbox":[55,146.95,1225,36.25]}
+{"kind":"shape","id":"sh/m5kbi1oj","slide":5,"name":"Rounded Rectangle 8","bbox":[55,78.25,732.98,3]}
+{"kind":"textbox","id":"sh/w32dkbuh","slide":5,"name":"TextBox 9","text":"流程","textPreview":"流程","textChars":2,"textLines":1,"bbox":[73,603.27,98.33,19.39]}
+{"kind":"textbox","id":"sh/x4vedgvm","slide":5,"name":"TextBox 10","text":"调研","textPreview":"调研","textChars":2,"textLines":1,"bbox":[229,600.57,87.33,19.39]}
+{"kind":"textbox","id":"sh/ahkvi1cb","slide":5,"name":"TextBox 11","text":"审查","textPreview":"审查","textChars":2,"textLines":1,"bbox":[448,600.57,70,19.39]}
+{"kind":"textbox","id":"sh/v2twb6dw","slide":5,"name":"TextBox 12","text":"评估","textPreview":"评估","textChars":2,"textLines":1,"bbox":[663,600.57,81,19.39]}
+{"kind":"textbox","id":"sh/k7mxovud","slide":5,"name":"TextBox 13","text":"报告","textPreview":"报告","textChars":2,"textLines":1,"bbox":[881,600.57,81,19.39]}
+{"kind":"textbox","id":"sh/58vehgvy","slide":5,"name":"TextBox 14","text":"提出路线图","textPreview":"提出路线图","textChars":5,"textLines":1,"bbox":[1087,600.57,134,19.39]}
+{"kind":"textbox","id":"sh/3i94r61s","slide":5,"name":"TextBox 25","text":"AD Legal 的工作","textPreview":"AD Legal 的工作","textChars":12,"textLines":1,"bbox":[113.41,237.54,207.19,25.85]}
+{"kind":"textbox","id":"sh/2h0ni107","slide":5,"name":"TextBox 26","text":"调研个人数据收集和处理活动","textPreview":"调研个人数据收集和处理活动","textChars":13,"textLines":1,"bbox":[96,283.31,596.09,20.15]}
+{"kind":"textbox","id":"sh/5o7mhcju","slide":5,"name":"TextBox 27","text":"审查企业正在处理的数据类别","textPreview":"审查企业正在处理的数据类别","textChars":13,"textLines":1,"bbox":[96,309.95,596.09,20.15]}
+{"kind":"textbox","id":"sh/kny587i9","slide":5,"name":"TextBox 28","text":"审查处理活动的目的和法律依据","textPreview":"审查处理活动的目的和法律依据","textChars":14,"textLines":1,"bbox":[96,336.59,596.09,20.15]}
+{"kind":"textbox","id":"sh/atcjidg7","slide":5,"name":"TextBox 29","text":"审查现有政策、流程和文件","textPreview":"审查现有政策、流程和文件","textChars":12,"textLines":1,"bbox":[96,363.23,596.09,20.15]}
+{"kind":"textbox","id":"sh/vu5kbihc","slide":5,"name":"TextBox 30","text":"审查责任分工和内部控制机制","textPreview":"审查责任分工和内部控制机制","textChars":13,"textLines":1,"bbox":[96,389.87,596.09,20.15]}
+{"kind":"textbox","id":"sh/wve1knyx","slide":5,"name":"TextBox 31","text":"审查数据共享活动及与第三方的关系","textPreview":"审查数据共享活动及与第三方的关系","textChars":16,"textLines":1,"bbox":[96,416.52,596.09,20.15]}
+{"kind":"textbox","id":"sh/xwn2dszi","slide":5,"name":"TextBox 32","text":"识别法律缺口和合规风险","textPreview":"识别法律缺口和合规风险","textChars":11,"textLines":1,"bbox":[96,443.16,596.09,20.15]}
+{"kind":"textbox","id":"sh/ihw3mxg3","slide":5,"name":"TextBox 33","text":"提出符合商业模式的整改方案","textPreview":"提出符合商业模式的整改方案","textChars":13,"textLines":1,"bbox":[96,469.8,596.09,20.15]}
+{"kind":"textbox","id":"sh/kjelony9","slide":5,"name":"TextBox 35","text":"交付成果","textPreview":"交付成果","textChars":4,"textLines":1,"bbox":[797,237.54,187.02,25.85]}
+{"kind":"textbox","id":"sh/5kn2hszu","slide":5,"name":"TextBox 36","text":"合规评估报告","textPreview":"合规评估报告","textChars":6,"textLines":1,"bbox":[780.09,290.57,425.15,19.39]}
+{"kind":"textbox","id":"sh/e1sjatgz","slide":5,"name":"TextBox 37","text":"• 详细的现状评估\n• 待整改事项清单\n• 优先级与风险评估\n• 解决方案与合规路线建议","textPreview":"• 详细的现状评估 | • 待整改事项清单 | • 优先级与风险评估 | • 解决方案与合规路线建议","textChars":44,"textLines":4,"bbox":[780.09,319.31,404.91,80.2]}
+{"kind":"textbox","id":"sh/zmlk3yhk","slide":5,"name":"TextBox 38","text":"帮助企业全面了解风险状况。","textPreview":"帮助企业全面了解风险状况。","textChars":13,"textLines":1,"bbox":[774.09,453.11,413.91,18.85]}
+{"kind":"textbox","id":"sh/fid07u98","slide":5,"name":"TextBox 39","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,285.31,5,12.51]}
+{"kind":"textbox","id":"sh/ehkzepsn","slide":5,"name":"TextBox 40","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,311.95,5,12.51]}
+{"kind":"textbox","id":"sh/1kvi94re","slide":5,"name":"TextBox 41","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,338.59,5,12.51]}
+{"kind":"textbox","id":"sh/gjmhgzqt","slide":5,"name":"TextBox 42","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,365.23,5,12.51]}
+{"kind":"textbox","id":"sh/3md0bu94","slide":5,"name":"TextBox 43","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,391.87,5,12.51]}
+{"kind":"textbox","id":"sh/2l4zip8j","slide":5,"name":"TextBox 44","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,418.52,5,12.51]}
+{"kind":"textbox","id":"sh/povid4ra","slide":5,"name":"TextBox 45","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,445.16,5,12.51]}
+{"kind":"textbox","id":"sh/onmhkzqp","slide":5,"name":"TextBox 46","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,471.8,5,12.51]}
+{"kind":"image","id":"im/8vulonap","slide":5,"name":"Picture 1","bbox":[-10.67,0,1304.89,741.6]}
+{"kind":"image","id":"im/9wnmhsba","slide":5,"name":"Picture 2","bbox":[55,593.27,1170,34]}
+{"kind":"image","id":"im/329w3qho","slide":5,"name":"Picture 3","bbox":[55,215.31,660.09,321.48]}
+{"kind":"image","id":"im/i10fulg3","slide":5,"name":"Picture 4","bbox":[737.09,215.31,487.91,321.48]}
+{"kind":"image","id":"im/54re5gzu","slide":5,"name":"Picture 5","bbox":[760.09,283.31,441.91,128.5]}
+{"kind":"image","id":"im/43ixwvy9","slide":5,"name":"Picture 6","bbox":[760.54,443.11,441.91,38.59]}
+{"kind":"image","id":"im/r69g7qhk","slide":5,"name":"Picture 15","bbox":[211,604.27,12,12]}
+{"kind":"image","id":"im/q50fylgf","slide":5,"name":"Picture 16","bbox":[357,605.27,7,11]}
+{"kind":"image","id":"im/d8ry90zq","slide":5,"name":"Picture 17","bbox":[433,604.27,9,12]}
+{"kind":"image","id":"im/s7ix0vy5","slide":5,"name":"Picture 18","bbox":[567,605.27,7,11]}
+{"kind":"image","id":"im/7apwv6hg","slide":5,"name":"Picture 19","bbox":[643,604.27,14,12]}
+{"kind":"image","id":"im/69wfm1gv","slide":5,"name":"Picture 20","bbox":[790,605.27,7,11]}
+{"kind":"image","id":"im/ap4zu90j","slide":5,"name":"Picture 21","bbox":[866,604.27,9,12]}
+{"kind":"image","id":"im/bqd03e14","slide":5,"name":"Picture 22","bbox":[1003,605.27,7,11]}
+{"kind":"image","id":"im/crmhwzip","slide":5,"name":"Picture 23","bbox":[1069,604.27,12,12]}
+{"kind":"image","id":"im/xsfi54za","slide":5,"name":"Picture 24","bbox":[78,239.81,18,18]}
+{"kind":"image","id":"im/214zqp0n","slide":5,"name":"Picture 34","bbox":[760.09,239.81,18,18]}
+{"kind":"image","id":"im/n2d0zu1s","slide":5,"name":"Picture 47","bbox":[768.23,451.98,18.73,18.73]}
+{"kind":"image","id":"im/o3mhszid","slide":5,"name":"Picture 49","bbox":[0,-18.43,188.32,188.32]}
+{"kind":"image","id":"im/p4vi14jy","slide":5,"name":"Picture 51","bbox":[1020,28.75,246.49,163.02]}
+{"kind":"notes","id":"nt/i107q5of","slide":5,"text":""}
+{"kind":"slide","id":"sl/x8f69ofe","slide":6,"title":"02. 流程与规章起草、标准化","textShapes":28}
+{"kind":"textbox","id":"sh/oryp8fah","slide":6,"name":"TextBox 7","text":"02. 流程与规章起草、标准化","textPreview":"02. 流程与规章起草、标准化","textChars":15,"textLines":1,"bbox":[55,150.09,1225,36.25]}
+{"kind":"shape","id":"sh/pc76hkr2","slide":6,"name":"Rounded Rectangle 8","bbox":[55,78.25,503.19,3]}
+{"kind":"textbox","id":"sh/h4bupgn6","slide":6,"name":"TextBox 9","text":"流程","textPreview":"流程","textChars":2,"textLines":1,"bbox":[73,562.91,94.11,19.39]}
+{"kind":"textbox","id":"sh/w32twb6l","slide":6,"name":"TextBox 10","text":"调研","textPreview":"调研","textChars":2,"textLines":1,"bbox":[212,560.21,89.4,19.39]}
+{"kind":"textbox","id":"sh/v2tcn650","slide":6,"name":"TextBox 11","text":"确定需求","textPreview":"确定需求","textChars":4,"textLines":1,"bbox":[391.78,560.21,143.4,19.39]}
+{"kind":"textbox","id":"sh/u1kbu1ov","slide":6,"name":"TextBox 12","text":"起草","textPreview":"起草","textChars":2,"textLines":1,"bbox":[639.78,560.21,94.11,19.39]}
+{"kind":"textbox","id":"sh/5svutgni","slide":6,"name":"TextBox 13","text":"修订","textPreview":"修订","textChars":2,"textLines":1,"bbox":[827.89,560.21,94.11,19.39]}
+{"kind":"textbox","id":"sh/47mt0b6x","slide":6,"name":"TextBox 14","text":"交付与指导","textPreview":"交付与指导","textChars":5,"textLines":1,"bbox":[1023.11,560.21,185.6,19.39]}
+{"kind":"textbox","id":"sh/ydgnit07","slide":6,"name":"TextBox 25","text":"AD Legal 的制定与标准化服务","textPreview":"AD Legal 的制定与标准化服务","textChars":18,"textLines":1,"bbox":[108,238.31,352.85,25.85]}
+{"kind":"textbox","id":"sh/zep4byhs","slide":6,"name":"TextBox 26","text":"个人数据保护规章与政策","textPreview":"个人数据保护规章与政策","textChars":11,"textLines":1,"bbox":[96,283.31,596.09,20.15]}
+{"kind":"textbox","id":"sh/gju58ji9","slide":6,"name":"TextBox 27","text":"内部个人数据处理流程","textPreview":"内部个人数据处理流程","textChars":10,"textLines":1,"bbox":[96,309.95,596.09,20.15]}
+{"kind":"textbox","id":"sh/1k3mhozu","slide":6,"name":"TextBox 28","text":"数据主体请求的接收和处理流程","textPreview":"数据主体请求的接收和处理流程","textChars":14,"textLines":1,"bbox":[96,336.59,596.09,20.15]}
+{"kind":"textbox","id":"sh/jet8nm1c","slide":6,"name":"TextBox 29","text":"数据管理、存储与删除/销毁流程","textPreview":"数据管理、存储与删除/销毁流程","textChars":15,"textLines":1,"bbox":[96,363.23,596.09,20.15]}
+{"kind":"textbox","id":"sh/idk7ehkr","slide":6,"name":"TextBox 30","text":"个人数据违规处理与事件应对流程","textPreview":"个人数据违规处理与事件应对流程","textChars":15,"textLines":1,"bbox":[96,389.87,596.09,20.15]}
+{"kind":"textbox","id":"sh/50bqpcj2","slide":6,"name":"TextBox 31","text":"数据处理第三方管理流程","textPreview":"数据处理第三方管理流程","textChars":11,"textLines":1,"bbox":[96,416.52,596.09,20.15]}
+{"kind":"textbox","id":"sh/4f2pgr2h","slide":6,"name":"TextBox 32","text":"通知书及数据处理同意表","textPreview":"通知书及数据处理同意表","textChars":11,"textLines":1,"bbox":[96,443.16,596.09,20.15]}
+{"kind":"textbox","id":"sh/va98j210","slide":6,"name":"TextBox 33","text":"劳动合同、合作伙伴及客户合同中的数据保护条款","textPreview":"劳动合同、合作伙伴及客户合同中的数据保护条款","textChars":22,"textLines":1,"bbox":[96,469.8,596.09,20.15]}
+{"kind":"textbox","id":"sh/hcrqlcj6","slide":6,"name":"TextBox 35","text":"交付成果","textPreview":"交付成果","textChars":4,"textLines":1,"bbox":[790.09,238.31,198.91,25.85]}
+{"kind":"textbox","id":"sh/wbipc72l","slide":6,"name":"TextBox 36","text":"标准文件与流程包","textPreview":"标准文件与流程包","textChars":8,"textLines":1,"bbox":[780.09,298.31,425.15,19.39]}
+{"kind":"textbox","id":"sh/7698f214","slide":6,"name":"TextBox 37","text":"根据企业的组织模式、业务活动和实际运营需求，量身定制并标准化设计。","textPreview":"根据企业的组织模式、业务活动和实际运营需求，量身定制并标准化设计。","textChars":33,"textLines":1,"bbox":[780.89,331.51,404.91,60.01]}
+{"kind":"textbox","id":"sh/m5076xkj","slide":6,"name":"TextBox 38","text":"确保方案可行并可在实践中统一实施。","textPreview":"确保方案可行并可在实践中统一实施。","textChars":17,"textLines":1,"bbox":[775.09,456.16,411.91,18.85]}
+{"kind":"textbox","id":"sh/2dkbalg3","slide":6,"name":"TextBox 39","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,285.31,5,12.51]}
+{"kind":"textbox","id":"sh/netcjqxo","slide":6,"name":"TextBox 40","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,311.95,5,12.51]}
+{"kind":"textbox","id":"sh/of2tcvy9","slide":6,"name":"TextBox 41","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,338.59,5,12.51]}
+{"kind":"textbox","id":"sh/pgbul0fu","slide":6,"name":"TextBox 42","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,365.23,5,12.51]}
+{"kind":"textbox","id":"sh/ep0b6lg7","slide":6,"name":"TextBox 43","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,391.87,5,12.51]}
+{"kind":"textbox","id":"sh/fq9cfqxc","slide":6,"name":"TextBox 44","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,418.52,5,12.51]}
+{"kind":"textbox","id":"sh/0r2t8vyx","slide":6,"name":"TextBox 45","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,445.16,5,12.51]}
+{"kind":"textbox","id":"sh/1sbuh0fi","slide":6,"name":"TextBox 46","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,471.8,5,12.51]}
+{"kind":"image","id":"im/xs7mt8nm","slide":6,"name":"Picture 1","bbox":[-10.8,0,1304.4,720]}
+{"kind":"image","id":"im/wrylk361","slide":6,"name":"Picture 2","bbox":[55,552.91,1170,34]}
+{"kind":"image","id":"im/ul8ryl07","slide":6,"name":"Picture 3","bbox":[55,215.31,660.09,297.62]}
+{"kind":"image","id":"im/vmh8r6hs","slide":6,"name":"Picture 4","bbox":[737.09,215.31,487.91,297.62]}
+{"kind":"image","id":"im/gnq90bid","slide":6,"name":"Picture 5","bbox":[760.09,283.31,441.91,135.2]}
+{"kind":"image","id":"im/hozqtgzy","slide":6,"name":"Picture 6","bbox":[760.09,445.16,441.91,40.59]}
+{"kind":"image","id":"im/ip8r2l0j","slide":6,"name":"Picture 15","bbox":[197,563.91,9,12]}
+{"kind":"image","id":"im/3q18vqh4","slide":6,"name":"Picture 16","bbox":[326,564.91,7,11]}
+{"kind":"image","id":"im/4ra94vi9","slide":6,"name":"Picture 17","bbox":[373.78,563.91,12,12]}
+{"kind":"image","id":"im/5sjqx0zu","slide":6,"name":"Picture 18","bbox":[559.78,564.91,7,11]}
+{"kind":"image","id":"im/qtsr650f","slide":6,"name":"Picture 19","bbox":[621.78,563.91,12,12]}
+{"kind":"image","id":"im/ru1szqh0","slide":6,"name":"Picture 20","bbox":[764.78,564.91,7,11]}
+{"kind":"image","id":"im/nil8nax8","slide":6,"name":"Picture 21","bbox":[809.89,563.91,12,12]}
+{"kind":"image","id":"im/2hc7u5wn","slide":6,"name":"Picture 22","bbox":[950.89,564.91,7,11]}
+{"kind":"image","id":"im/pk3qp0fy","slide":6,"name":"Picture 23","bbox":[1003.11,563.91,14,12]}
+{"kind":"image","id":"im/ojupwvet","slide":6,"name":"Picture 24","bbox":[78,239.81,20,18]}
+{"kind":"image","id":"im/fu18jqxw","slide":6,"name":"Picture 34","bbox":[760.09,239.81,20,18]}
+{"kind":"image","id":"im/ets7qlwb","slide":6,"name":"Picture 47","bbox":[771,457.46,15,16.36]}
+{"kind":"image","id":"im/1wjql0f2","slide":6,"name":"Picture 49","bbox":[0,-18.43,188.32,188.32]}
+{"kind":"image","id":"im/0vapsveh","slide":6,"name":"Picture 51","bbox":[1020,28.75,246.49,163.02]}
+{"kind":"notes","id":"nt/x8f69ofe","slide":6,"text":""}
+{"kind":"slide","id":"sl/gnmp4jqx","slide":7,"title":"03. 行政程序实施","textShapes":29}
+{"kind":"textbox","id":"sh/kzmdova1","slide":7,"name":"TextBox 5","text":"03. 行政程序实施","textPreview":"03. 行政程序实施","textChars":10,"textLines":1,"bbox":[55,148.26,1225,36.25]}
+{"kind":"shape","id":"sh/l0vuh0rm","slide":7,"name":"Rounded Rectangle 6","bbox":[55,78.25,637.8,3]}
+{"kind":"textbox","id":"sh/eh0ba1sr","slide":7,"name":"TextBox 7","text":"流程","textPreview":"流程","textChars":2,"textLines":1,"bbox":[73,542.58,96.19,19.39]}
+{"kind":"textbox","id":"sh/fi9c369c","slide":7,"name":"TextBox 8","text":"评估义务","textPreview":"评估义务","textChars":4,"textLines":1,"bbox":[197.22,539.89,157.22,19.39]}
+{"kind":"textbox","id":"sh/baxkjqlk","slide":7,"name":"TextBox 9","text":"收集信息","textPreview":"收集信息","textChars":4,"textLines":1,"bbox":[409.21,539.89,157.19,19.39]}
+{"kind":"textbox","id":"sh/a9ojq5kz","slide":7,"name":"TextBox 10","text":"起草","textPreview":"起草","textChars":2,"textLines":1,"bbox":[654.65,539.89,96.19,19.39]}
+{"kind":"textbox","id":"sh/xcz2l03q","slide":7,"name":"TextBox 11","text":"完成并提交","textPreview":"完成并提交","textChars":5,"textLines":1,"bbox":[840.09,539.89,140.19,19.39]}
+{"kind":"textbox","id":"sh/cbq1sv25","slide":7,"name":"TextBox 12","text":"跟进结果","textPreview":"跟进结果","textChars":4,"textLines":1,"bbox":[1068.52,539.89,140.19,19.39]}
+{"kind":"textbox","id":"sh/q143ylov","slide":7,"name":"TextBox 23","text":"数据处理影响评估（DPIA）文件","textPreview":"数据处理影响评估（DPIA）文件","textChars":16,"textLines":1,"bbox":[102,278.57,465.66,25.85]}
+{"kind":"textbox","id":"sh/r2dkrq5g","slide":7,"name":"TextBox 24","text":"确定义务及须编制文件的情形","textPreview":"确定义务及须编制文件的情形","textChars":13,"textLines":1,"bbox":[96,321.77,507,20.15]}
+{"kind":"textbox","id":"sh/s3ml0v61","slide":7,"name":"TextBox 25","text":"收集、审查信息并评估处理流程","textPreview":"收集、审查信息并评估处理流程","textChars":14,"textLines":1,"bbox":[96,348.41,507,20.15]}
+{"kind":"textbox","id":"sh/d4f2t0nm","slide":7,"name":"TextBox 26","text":"起草并完善影响评估文件","textPreview":"起草并完善影响评估文件","textChars":11,"textLines":1,"bbox":[96,375.05,507,20.15]}
+{"kind":"textbox","id":"sh/e5o32lor","slide":7,"name":"TextBox 27","text":"指导企业完成文件存储/提交程序","textPreview":"指导企业完成文件存储/提交程序","textChars":15,"textLines":1,"bbox":[96,401.69,507,20.15]}
+{"kind":"textbox","id":"sh/f6xkvq5c","slide":7,"name":"TextBox 28","text":"跟进并处理范围内出现的问题","textPreview":"跟进并处理范围内出现的问题","textChars":13,"textLines":1,"bbox":[96,428.33,507,20.15]}
+{"kind":"textbox","id":"sh/ozq5szq9","slide":7,"name":"TextBox 30","text":"跨境数据传输文件","textPreview":"跨境数据传输文件","textChars":8,"textLines":1,"bbox":[705,278.57,407.4,25.85]}
+{"kind":"textbox","id":"sh/nyh4jupo","slide":7,"name":"TextBox 31","text":"确定向境外传输数据的活动","textPreview":"确定向境外传输数据的活动","textChars":12,"textLines":1,"bbox":[695,321.77,507,20.15]}
+{"kind":"textbox","id":"sh/2x8nqp83","slide":7,"name":"TextBox 32","text":"评估法律义务与传输机制","textPreview":"评估法律义务与传输机制","textChars":11,"textLines":1,"bbox":[695,348.41,507,20.15]}
+{"kind":"textbox","id":"sh/x4j6p47q","slide":7,"name":"TextBox 33","text":"审查数据接收方/发送方的责任","textPreview":"审查数据接收方/发送方的责任","textChars":14,"textLines":1,"bbox":[695,375.05,507,20.15]}
+{"kind":"textbox","id":"sh/c3a5wzq5","slide":7,"name":"TextBox 34","text":"起草并完善数据传输影响评估文件","textPreview":"起草并完善数据传输影响评估文件","textChars":15,"textLines":1,"bbox":[695,401.69,507,20.15]}
+{"kind":"textbox","id":"sh/b2h4nupk","slide":7,"name":"TextBox 35","text":"协助向公安部提交并跟进结果","textPreview":"协助向公安部提交并跟进结果","textChars":13,"textLines":1,"bbox":[695,428.33,507,20.15]}
+{"kind":"textbox","id":"sh/a18nup8z","slide":7,"name":"TextBox 36","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,323.77,5,12.51]}
+{"kind":"textbox","id":"sh/lsj6t47m","slide":7,"name":"TextBox 37","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,350.41,5,12.51]}
+{"kind":"textbox","id":"sh/kra50jqh","slide":7,"name":"TextBox 38","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,377.05,5,12.51]}
+{"kind":"textbox","id":"sh/wneps3ap","slide":7,"name":"TextBox 39","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,403.69,5,12.51]}
+{"kind":"textbox","id":"sh/honq18ru","slide":7,"name":"TextBox 40","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,430.33,5,12.51]}
+{"kind":"textbox","id":"sh/ulc7qdsj","slide":7,"name":"TextBox 41","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[677,323.77,5,12.51]}
+{"kind":"textbox","id":"sh/vm58zi94","slide":7,"name":"TextBox 42","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[677,350.41,5,12.51]}
+{"kind":"textbox","id":"sh/8jupo3ad","slide":7,"name":"TextBox 43","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[677,377.05,5,12.51]}
+{"kind":"textbox","id":"sh/9k3qx8ry","slide":7,"name":"TextBox 44","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[677,403.69,5,12.51]}
+{"kind":"textbox","id":"sh/mxc7mts7","slide":7,"name":"TextBox 45","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[677,430.33,5,12.51]}
+{"kind":"image","id":"im/o3qhkreh","slide":7,"name":"Picture 1","bbox":[-12.01,0,1305.78,720]}
+{"kind":"image","id":"im/b6h0v6ds","slide":7,"name":"Picture 2","bbox":[55,532.58,1170,34]}
+{"kind":"image","id":"im/q58jm1wn","slide":7,"name":"Picture 3","bbox":[55,256.77,571,214.7]}
+{"kind":"image","id":"im/8bahcbul","slide":7,"name":"Picture 4","bbox":[654,256.77,571,214.7]}
+{"kind":"image","id":"im/9cjylwb6","slide":7,"name":"Picture 13","bbox":[179.22,543.58,12,12]}
+{"kind":"image","id":"im/m98za1cf","slide":7,"name":"Picture 14","bbox":[360.44,544.58,7,11]}
+{"kind":"image","id":"im/na1gj6t0","slide":7,"name":"Picture 15","bbox":[392.21,543.58,11,12]}
+{"kind":"image","id":"im/07qh8rup","slide":7,"name":"Picture 16","bbox":[584.43,544.58,7,11]}
+{"kind":"image","id":"im/l8zyhwba","slide":7,"name":"Picture 17","bbox":[636.65,543.58,12,12]}
+{"kind":"image","id":"im/y58z6hcj","slide":7,"name":"Picture 18","bbox":[769.87,544.58,7,11]}
+{"kind":"image","id":"im/z6hgfmt4","slide":7,"name":"Picture 19","bbox":[822.09,543.58,12,12]}
+{"kind":"image","id":"im/c3qh4rud","slide":7,"name":"Picture 20","bbox":[998.3,544.58,7,11]}
+{"kind":"image","id":"im/d4zydcby","slide":7,"name":"Picture 21","bbox":[1050.52,543.58,12,12]}
+{"kind":"image","id":"im/to76lozq","slide":7,"name":"Picture 22","bbox":[78,279.77,14,18]}
+{"kind":"image","id":"im/sny5sji5","slide":7,"name":"Picture 29","bbox":[677,279.77,18,18]}
+{"kind":"image","id":"im/7mpojehk","slide":7,"name":"Picture 47","bbox":[0,-18.43,188.32,188.32]}
+{"kind":"image","id":"im/6lgnq90z","slide":7,"name":"Picture 49","bbox":[1020,28.75,246.49,163.02]}
+{"kind":"notes","id":"nt/gnmp4jqx","slide":7,"text":""}
+{"kind":"slide","id":"sl/fu1gfa1s","slide":8,"title":"04. 外包 DPO（个人数据保护人员）","textShapes":28}
+{"kind":"textbox","id":"sh/je9g3ahk","slide":8,"name":"TextBox 7","text":"04. 外包 DPO（个人数据保护人员）","textPreview":"04. 外包 DPO（个人数据保护人员）","textChars":20,"textLines":1,"bbox":[55,145.82,1225,36.25]}
+{"kind":"shape","id":"sh/id0fu50z","slide":8,"name":"Rounded Rectangle 8","bbox":[55,78.25,532.59,3]}
+{"kind":"textbox","id":"sh/o7ydoret","slide":8,"name":"TextBox 9","text":"流程","textPreview":"流程","textChars":2,"textLines":1,"bbox":[73,578.72,84,19.39]}
+{"kind":"textbox","id":"sh/98rehwve","slide":8,"name":"TextBox 10","text":"了解需求","textPreview":"了解需求","textChars":4,"textLines":1,"bbox":[201.66,576.02,146.66,19.39]}
+{"kind":"textbox","id":"sh/m5gvmhwn","slide":8,"name":"TextBox 11","text":"确定范围","textPreview":"确定范围","textChars":4,"textLines":1,"bbox":[406.19,576.02,146.66,19.39]}
+{"kind":"textbox","id":"sh/n6pwfmd8","slide":8,"name":"TextBox 12","text":"承担角色","textPreview":"承担角色","textChars":4,"textLines":1,"bbox":[615.28,576.02,145.81,19.39]}
+{"kind":"textbox","id":"sh/0jydkreh","slide":8,"name":"TextBox 13","text":"跟进合规","textPreview":"跟进合规","textChars":4,"textLines":1,"bbox":[827.37,576.02,147.76,19.39]}
+{"kind":"textbox","id":"sh/1k7edwv2","slide":8,"name":"TextBox 14","text":"咨询与报告","textPreview":"咨询与报告","textChars":5,"textLines":1,"bbox":[1062.13,576.02,147.76,19.39]}
+{"kind":"textbox","id":"sh/kredcr6t","slide":8,"name":"TextBox 24","text":"AD Legal 的工作","textPreview":"AD Legal 的工作","textChars":12,"textLines":1,"bbox":[111,238.31,198.66,25.85]}
+{"kind":"textbox","id":"sh/jq5w365o","slide":8,"name":"TextBox 25","text":"就个人数据保护职能的组织与运行提供咨询","textPreview":"就个人数据保护职能的组织与运行提供咨询","textChars":19,"textLines":1,"bbox":[96,283.31,596.09,20.15]}
+{"kind":"textbox","id":"sh/i5wva1o3","slide":8,"name":"TextBox 26","text":"按约定范围提供履行 DPO 职能的人员","textPreview":"按约定范围提供履行 DPO 职能的人员","textChars":19,"textLines":1,"bbox":[96,309.95,596.09,20.15]}
+{"kind":"textbox","id":"sh/x4ne1wni","slide":8,"name":"TextBox 27","text":"跟进并协助企业履行合规义务","textPreview":"跟进并协助企业履行合规义务","textChars":13,"textLines":1,"bbox":[96,336.59,596.09,20.15]}
+{"kind":"textbox","id":"sh/w3ed8r6x","slide":8,"name":"TextBox 28","text":"就日常发生的数据法律问题提供咨询","textPreview":"就日常发生的数据法律问题提供咨询","textChars":16,"textLines":1,"bbox":[96,363.23,596.09,20.15]}
+{"kind":"textbox","id":"sh/m9sb2x4v","slide":8,"name":"TextBox 29","text":"协助定期审查和更新文件、流程","textPreview":"协助定期审查和更新文件、流程","textChars":14,"textLines":1,"bbox":[96,389.87,596.09,20.15]}
+{"kind":"textbox","id":"sh/na1sb2lg","slide":8,"name":"TextBox 30","text":"配合处理数据主体提出的请求/投诉","textPreview":"配合处理数据主体提出的请求/投诉","textChars":16,"textLines":1,"bbox":[96,416.52,596.09,20.15]}
+{"kind":"textbox","id":"sh/8bat47ml","slide":8,"name":"TextBox 31","text":"及时提供数据事件应对和整改建议","textPreview":"及时提供数据事件应对和整改建议","textChars":15,"textLines":1,"bbox":[96,443.16,596.09,20.15]}
+{"kind":"textbox","id":"sh/9w3uds36","slide":8,"name":"TextBox 32","text":"更新新规并定期提交合规报告","textPreview":"更新新规并定期提交合规报告","textChars":13,"textLines":1,"bbox":[96,469.8,596.09,20.15]}
+{"kind":"textbox","id":"sh/z61s7il4","slide":8,"name":"TextBox 34","text":"获得的价值","textPreview":"获得的价值","textChars":5,"textLines":1,"bbox":[793.09,238.31,200.5,25.85]}
+{"kind":"textbox","id":"sh/07atgnmp","slide":8,"name":"TextBox 35","text":"专职 DPO 联系人","textPreview":"专职 DPO 联系人","textChars":10,"textLines":1,"bbox":[781.75,291.05,425.15,19.39]}
+{"kind":"textbox","id":"sh/l8ja9s3a","slide":8,"name":"TextBox 36","text":"• 具备个人数据保护专业知识的人员\n• 定期合规评估报告\n• 24/7 事件处理咨询与指引\n• 持续改进和维持合规的建议","textPreview":"• 具备个人数据保护专业知识的人员 | • 定期合规评估报告 | • 24/7 事件处理咨询与指引 | • 持续改进和维持合规的建议","textChars":60,"textLines":4,"bbox":[780.09,319.31,404.91,80.2]}
+{"kind":"textbox","id":"sh/q18bad4n","slide":8,"name":"TextBox 37","text":"优化内部人力成本，同时保障独立性与专业性。","textPreview":"优化内部人力成本，同时保障独立性与专业性。","textChars":21,"textLines":1,"bbox":[793.09,433.81,413.91,37.7]}
+{"kind":"textbox","id":"sh/b2hs3il8","slide":8,"name":"TextBox 38","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,285.31,5,12.51]}
+{"kind":"textbox","id":"sh/3u18fepo","slide":8,"name":"TextBox 39","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,311.95,5,12.51]}
+{"kind":"textbox","id":"sh/2ts769o3","slide":8,"name":"TextBox 40","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,338.59,5,12.51]}
+{"kind":"textbox","id":"sh/pwjqho7u","slide":8,"name":"TextBox 41","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,365.23,5,12.51]}
+{"kind":"textbox","id":"sh/4vap8j69","slide":8,"name":"TextBox 42","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,391.87,5,12.51]}
+{"kind":"textbox","id":"sh/fq1obeps","slide":8,"name":"TextBox 43","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,418.52,5,12.51]}
+{"kind":"textbox","id":"sh/up872987","slide":8,"name":"TextBox 44","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,445.16,5,12.51]}
+{"kind":"textbox","id":"sh/hsjqd47y","slide":8,"name":"TextBox 45","text":"■","textPreview":"■","textChars":1,"textLines":1,"bbox":[78,471.8,5,12.51]}
+{"kind":"image","id":"im/vqd4ja5w","slide":8,"name":"Picture 1","bbox":[-8,0,1307.56,720]}
+{"kind":"image","id":"im/4fmlwfmd","slide":8,"name":"Picture 2","bbox":[55,568.72,1170,34]}
+{"kind":"image","id":"im/5gvmpkny","slide":8,"name":"Picture 3","bbox":[55,215.31,660.09,297.62]}
+{"kind":"image","id":"im/fahofep0","slide":8,"name":"Picture 4","bbox":[737.09,215.31,487.91,297.62]}
+{"kind":"image","id":"im/e987m9of","slide":8,"name":"Picture 5","bbox":[760.09,283.31,441.91,128.5]}
+{"kind":"image","id":"im/1cz6ho76","slide":8,"name":"Picture 6","bbox":[760.09,423.81,441.91,56]}
+{"kind":"image","id":"im/0bqpoj6l","slide":8,"name":"Picture 15","bbox":[186.66,579.72,9,12]}
+{"kind":"image","id":"im/r6xobep4","slide":8,"name":"Picture 16","bbox":[354.31,580.72,7,11]}
+{"kind":"image","id":"im/qloni9oj","slide":8,"name":"Picture 17","bbox":[388.19,579.72,12,12]}
+{"kind":"image","id":"im/d8f6d47a","slide":8,"name":"Picture 18","bbox":[562.85,580.72,7,11]}
+{"kind":"image","id":"im/s76pkz6p","slide":8,"name":"Picture 19","bbox":[600.28,579.72,9,12]}
+{"kind":"image","id":"im/b21onyp8","slide":8,"name":"Picture 20","bbox":[771.94,580.72,7,11]}
+{"kind":"image","id":"im/a1s7uton","slide":8,"name":"Picture 21","bbox":[809.37,579.72,12,12]}
+{"kind":"image","id":"im/mxcrmx8v","slide":8,"name":"Picture 22","bbox":[992.03,580.72,7,11]}
+{"kind":"image","id":"im/7ylsf29g","slide":8,"name":"Picture 23","bbox":[78,239.81,23,18]}
+{"kind":"image","id":"im/8zu9o7q1","slide":8,"name":"Picture 33","bbox":[760.09,239.81,23,18]}
+{"kind":"image","id":"im/t0nahcrm","slide":8,"name":"Picture 46","bbox":[774.09,436.81,25.96,25.96]}
+{"kind":"image","id":"im/u1wrqh87","slide":8,"name":"Picture 48","bbox":[0,-18.43,188.32,188.32]}
+{"kind":"image","id":"im/v25sj29s","slide":8,"name":"Picture 50","bbox":[1020,28.75,246.49,163.02]}
+{"kind":"image","id":"im/g3e9s7qd","slide":8,"name":"Picture 52","bbox":[1041.41,580.82,14,12]}
+{"kind":"notes","id":"nt/fu1gfa1s","slide":8,"text":""}
+{"kind":"slide","id":"sl/udsvah03","slide":9,"title":"05. 个人数据保护培训","textShapes":25}
+{"kind":"textbox","id":"sh/ofq5svm5","slide":9,"name":"TextBox 6","text":"05. 个人数据保护培训","textPreview":"05. 个人数据保护培训","textChars":12,"textLines":1,"bbox":[55,151.89,1225,36.25]}
+{"kind":"shape","id":"sh/bih4na5w","slide":9,"name":"Rounded Rectangle 7","bbox":[55,78.25,609.09,3]}
+{"kind":"textbox","id":"sh/ah8nu54b","slide":9,"name":"TextBox 8","text":"流程","textPreview":"流程","textChars":2,"textLines":1,"bbox":[69.97,570.29,95.77,19.39]}
+{"kind":"textbox","id":"sh/oza1gfyh","slide":9,"name":"TextBox 9","text":"需求调研","textPreview":"需求调研","textChars":4,"textLines":1,"bbox":[195.77,569.44,154.77,19.39]}
+{"kind":"textbox","id":"sh/p0ji9kf2","slide":9,"name":"TextBox 10","text":"课程设计","textPreview":"课程设计","textChars":4,"textLines":1,"bbox":[383.11,570.63,148.77,19.39]}
+{"kind":"textbox","id":"sh/2xsjepgb","slide":9,"name":"TextBox 11","text":"组织培训","textPreview":"组织培训","textChars":4,"textLines":1,"bbox":[573.44,570.63,142.77,19.39]}
+{"kind":"textbox","id":"sh/3y107axw","slide":9,"name":"TextBox 12","text":"案例讨论","textPreview":"案例讨论","textChars":4,"textLines":1,"bbox":[761.81,570.63,182.53,19.39]}
+{"kind":"textbox","id":"sh/cnu1kzyd","slide":9,"name":"TextBox 13","text":"培训后指导","textPreview":"培训后指导","textChars":5,"textLines":1,"bbox":[999.34,570.63,214.6,19.39]}
+{"kind":"textbox","id":"sh/do3id4fy","slide":9,"name":"TextBox 14","text":"针对各项业务量身定制的专业培训课程：","textPreview":"针对各项业务量身定制的专业培训课程：","textChars":18,"textLines":1,"bbox":[472,358.06,336,35.1]}
+{"kind":"textbox","id":"sh/va103ep4","slide":9,"name":"TextBox 25","text":"通用意识","textPreview":"通用意识","textChars":4,"textLines":1,"bbox":[124,307.19,194.32,21.12]}
+{"kind":"textbox","id":"sh/u9sja98z","slide":9,"name":"TextBox 26","text":"■ 个人数据保护基本原则","textPreview":"■ 个人数据保护基本原则","textChars":12,"textLines":1,"bbox":[76,356.96,340.38,18.85]}
+{"kind":"textbox","id":"sh/xgzitk76","slide":9,"name":"TextBox 27","text":"■ 员工处理数据时的责任","textPreview":"■ 员工处理数据时的责任","textChars":12,"textLines":1,"bbox":[76,389.66,322,18.85]}
+{"kind":"textbox","id":"sh/cf6h0fql","slide":9,"name":"TextBox 28","text":"■ 应避免的违规行为与风险","textPreview":"■ 应避免的违规行为与风险","textChars":13,"textLines":1,"bbox":[76,420.33,322,18.85]}
+{"kind":"textbox","id":"sh/2l4faloj","slide":9,"name":"TextBox 29","text":"■ 企业内部规定与制度","textPreview":"■ 企业内部规定与制度","textChars":11,"textLines":1,"bbox":[76,451.01,322,18.85]}
+{"kind":"textbox","id":"sh/onmxcv69","slide":9,"name":"TextBox 31","text":"按部门","textPreview":"按部门","textChars":3,"textLines":1,"bbox":[520,307.19,148.89,21.12]}
+{"kind":"textbox","id":"sh/7y14jyd8","slide":9,"name":"TextBox 39","text":"实际情境","textPreview":"实际情境","textChars":4,"textLines":1,"bbox":[916,307.19,210.07,21.12]}
+{"kind":"textbox","id":"sh/mdsnatcn","slide":9,"name":"TextBox 40","text":"■ 数据泄露或丢失事件","textPreview":"■ 数据泄露或丢失事件","textChars":11,"textLines":1,"bbox":[868.38,358.06,322,18.85]}
+{"kind":"textbox","id":"sh/903ml8be","slide":9,"name":"TextBox 41","text":"■ 错发客户/员工数据","textPreview":"■ 错发客户/员工数据","textChars":11,"textLines":1,"bbox":[868.38,389.66,322,18.85]}
+{"kind":"textbox","id":"sh/8zu5c3ut","slide":9,"name":"TextBox 42","text":"■ 与第三方合作伙伴共享数据","textPreview":"■ 与第三方合作伙伴共享数据","textChars":14,"textLines":1,"bbox":[867.72,420.33,322,18.85]}
+{"kind":"textbox","id":"sh/v2l4nitk","slide":9,"name":"TextBox 43","text":"■ 接收和处理撤回同意的请求","textPreview":"■ 接收和处理撤回同意的请求","textChars":14,"textLines":1,"bbox":[868.38,451.01,322,18.85]}
+{"kind":"textbox","id":"sh/fa54zi9o","slide":9,"name":"Rectangle: Rounded Corners 52","text":"人力资源（HR）","textPreview":"人力资源（HR）","textChars":8,"textLines":1,"bbox":[473.14,409.32,96.13,24.98]}
+{"kind":"textbox","id":"sh/t8nmx8ri","slide":9,"name":"Rectangle: Rounded Corners 54","text":"销售","textPreview":"销售","textChars":2,"textLines":1,"bbox":[577.31,408.96,123.79,26.18]}
+{"kind":"textbox","id":"sh/r654vi9c","slide":9,"name":"Rectangle: Rounded Corners 56","text":"市场营销","textPreview":"市场营销","textChars":4,"textLines":1,"bbox":[577.31,443.58,96.13,24.98]}
+{"kind":"textbox","id":"sh/5432t8rm","slide":9,"name":"Rectangle: Rounded Corners 58","text":"客户服务","textPreview":"客户服务","textChars":4,"textLines":1,"bbox":[709.03,410.16,96.13,24.98]}
+{"kind":"textbox","id":"sh/kzm14z2p","slide":9,"name":"Rectangle: Rounded Corners 60","text":"信息技术","textPreview":"信息技术","textChars":4,"textLines":1,"bbox":[473.14,443.58,96.13,24.98]}
+{"kind":"textbox","id":"sh/yx4j2pkj","slide":9,"name":"Rectangle: Rounded Corners 62","text":"管理层","textPreview":"管理层","textChars":3,"textLines":1,"bbox":[681.48,443.08,96.13,24.98]}
+{"kind":"image","id":"im/qlobm98v","slide":9,"name":"Picture 1","bbox":[-9.09,0,1307.62,720]}
+{"kind":"image","id":"im/bmxsve9g","slide":9,"name":"Picture 2","bbox":[55,563.32,1170,34]}
+{"kind":"image","id":"im/cnqtojql","slide":9,"name":"Picture 3","bbox":[55,275.94,378,210.13]}
+{"kind":"image","id":"im/dozaxor6","slide":9,"name":"Picture 4","bbox":[451,275.94,378,210.13]}
+{"kind":"image","id":"im/2xori98j","slide":9,"name":"Picture 5","bbox":[847,275.94,378,210.13]}
+{"kind":"image","id":"im/3yxsru94","slide":9,"name":"Picture 15","bbox":[174.77,574.32,15,12]}
+{"kind":"image","id":"im/5c3excbm","slide":9,"name":"Picture 16","bbox":[343.53,575.32,7,11]}
+{"kind":"image","id":"im/kbud47a1","slide":9,"name":"Picture 17","bbox":[365.11,574.32,12,12]}
+{"kind":"image","id":"im/jalwv2tg","slide":9,"name":"Picture 18","bbox":[532.88,575.32,7,11]}
+{"kind":"image","id":"im/i9cv2xsb","slide":9,"name":"Picture 19","bbox":[552.44,574.32,15,12]}
+{"kind":"image","id":"im/xo3etsbq","slide":9,"name":"Picture 20","bbox":[716.2,575.32,7,11]}
+{"kind":"image","id":"im/wnud0na5","slide":9,"name":"Picture 21","bbox":[740.81,574.32,15,12]}
+{"kind":"image","id":"im/vmlwritk","slide":9,"name":"Picture 22","bbox":[951.67,575.32,7,11]}
+{"kind":"image","id":"im/alsvydsz","slide":9,"name":"Picture 23","bbox":[982.34,574.32,11,12]}
+{"kind":"image","id":"im/9kjupsbe","slide":9,"name":"Picture 24","bbox":[76,298.94,36,36]}
+{"kind":"image","id":"im/8jadwnat","slide":9,"name":"Picture 30","bbox":[472,298.94,36,36]}
+{"kind":"image","id":"im/kzm18jmh","slide":9,"name":"Picture 38","bbox":[868,298.94,36,36]}
+{"kind":"image","id":"im/lkvihonm","slide":9,"name":"Picture 44","bbox":[85,309.94,18,14]}
+{"kind":"image","id":"im/yx4j6t4b","slide":9,"name":"Picture 45","bbox":[482,309.94,16,14]}
+{"kind":"image","id":"im/zyd0fy5w","slide":9,"name":"Picture 46","bbox":[879,309.94,14,14]}
+{"kind":"image","id":"im/8nm1c3md","slide":9,"name":"Picture 48","bbox":[0,-18.43,188.32,188.32]}
+{"kind":"image","id":"im/9ofil8ny","slide":9,"name":"Picture 50","bbox":[1020,28.75,246.49,163.02]}
+{"kind":"notes","id":"nt/udsvah03","slide":9,"text":""}
+{"kind":"slide","id":"sl/m90b6t0r","slide":10,"title":"全面服务流程","textShapes":21}
+{"kind":"textbox","id":"sh/zelojyl8","slide":10,"name":"TextBox 3","text":"全面服务流程","textPreview":"全面服务流程","textChars":6,"textLines":1,"bbox":[55,152.07,1225,36.25]}
+{"kind":"shape","id":"sh/ydcnatkn","slide":10,"name":"Rounded Rectangle 4","bbox":[55,78.25,769.8,3]}
+{"kind":"textbox","id":"sh/l036l83y","slide":10,"name":"TextBox 5","text":"全程陪伴企业开展合规工作","textPreview":"全程陪伴企业开展合规工作","textChars":12,"textLines":1,"bbox":[54.94,235.73,1170,22.13]}
+{"kind":"shape","id":"sh/kzu5c32t","slide":10,"name":"Rectangle 6","bbox":[125.2,368,1029.59,3]}
+{"kind":"textbox","id":"sh/725onyl4","slide":10,"name":"TextBox 7","text":"从现状评估到合规体系的建立、实施与维护，AD Legal 是企业在个人数据治理和保护全过程中的可靠法律伙伴。","textPreview":"从现状评估到合规体系的建立、实施与维护，AD Legal 是企业在个人数据治理和保护全过程中的可靠法律伙伴。","textChars":54,"textLines":1,"bbox":[155.67,561.97,988.59,42.17]}
+{"kind":"textbox","id":"sh/d87uxg3m","slide":10,"name":"TextBox 10","text":"调研","textPreview":"调研","textChars":2,"textLines":1,"bbox":[108.83,421.38,76.83,19.39]}
+{"kind":"textbox","id":"sh/q5gb21kb","slide":10,"name":"TextBox 11","text":"了解企业运营模式和需求。","textPreview":"了解企业运营模式和需求。","textChars":12,"textLines":1,"bbox":[54.94,450.19,181.34,32.74]}
+{"kind":"textbox","id":"sh/1cru1g3y","slide":10,"name":"TextBox 14","text":"评估","textPreview":"评估","textChars":2,"textLines":1,"bbox":[306.27,421.38,76.5,19.39]}
+{"kind":"textbox","id":"sh/e9gb61k7","slide":10,"name":"TextBox 15","text":"确定义务、现状与优先风险。","textPreview":"确定义务、现状与优先风险。","textChars":13,"textLines":1,"bbox":[254.16,450.75,181.34,32.74]}
+{"kind":"textbox","id":"sh/p0ru503u","slide":10,"name":"TextBox 18","text":"建设","textPreview":"建设","textChars":2,"textLines":1,"bbox":[498.9,421.38,90.88,19.39]}
+{"kind":"textbox","id":"sh/xwnupgvy","slide":10,"name":"TextBox 19","text":"设计解决方案、文件、流程和治理机制。","textPreview":"设计解决方案、文件、流程和治理机制。","textChars":18,"textLines":1,"bbox":[450.44,451.02,181.34,32.74]}
+{"kind":"textbox","id":"sh/atwbelcn","slide":10,"name":"TextBox 22","text":"实施","textPreview":"实施","textChars":2,"textLines":1,"bbox":[692.86,421.38,87,19.39]}
+{"kind":"textbox","id":"sh/lk7ut0va","slide":10,"name":"TextBox 23","text":"协助法律程序并落地执行。","textPreview":"协助法律程序并落地执行。","textChars":12,"textLines":1,"bbox":[648.16,450.19,181.34,32.74]}
+{"kind":"textbox","id":"sh/yxgbilcj","slide":10,"name":"TextBox 26","text":"培训","textPreview":"培训","textChars":2,"textLines":1,"bbox":[899.87,421.38,76.5,19.39]}
+{"kind":"textbox","id":"sh/1o3ahwvq","slide":10,"name":"TextBox 27","text":"提升员工意识和能力。","textPreview":"提升员工意识和能力。","textChars":10,"textLines":1,"bbox":[847.45,451.12,181.34,32.74]}
+{"kind":"textbox","id":"sh/ru18r2to","slide":10,"name":"TextBox 30","text":"持续支持","textPreview":"持续支持","textChars":4,"textLines":1,"bbox":[1083.17,421.36,99.3,19.39]}
+{"kind":"textbox","id":"sh/cva9k7a9","slide":10,"name":"TextBox 31","text":"提供外包 DPO、跟进、更新并长期维持合规。","textPreview":"提供外包 DPO、跟进、更新并长期维持合规。","textChars":22,"textLines":1,"bbox":[1042.15,451.34,181.34,48.9]}
+{"kind":"textbox","id":"sh/kbix4zyp","slide":10,"name":"Rectangle: Rounded Corners 46","text":"步骤 01","textPreview":"步骤 01","textChars":5,"textLines":1,"bbox":[111.05,377.93,72.37,24.98]}
+{"kind":"textbox","id":"sh/6d0f6pgv","slide":10,"name":"Rectangle: Rounded Corners 48","text":"步骤 02","textPreview":"步骤 02","textChars":5,"textLines":1,"bbox":[307.27,377.93,72.37,24.98]}
+{"kind":"textbox","id":"sh/pkbep4fe","slide":10,"name":"Rectangle: Rounded Corners 50","text":"步骤 04","textPreview":"步骤 04","textChars":5,"textLines":1,"bbox":[702.64,377.93,72.37,24.98]}
+{"kind":"textbox","id":"sh/3itwnex8","slide":10,"name":"Rectangle: Rounded Corners 52","text":"步骤 05","textPreview":"步骤 05","textChars":5,"textLines":1,"bbox":[901.93,377.93,72.37,24.98]}
+{"kind":"textbox","id":"sh/hgrel4fi","slide":10,"name":"Rectangle: Rounded Corners 54","text":"步骤 03","textPreview":"步骤 03","textChars":5,"textLines":1,"bbox":[505.07,377.93,72.37,24.98]}
+{"kind":"textbox","id":"sh/fe9wjuxc","slide":10,"name":"Rectangle: Rounded Corners 56","text":"步骤 06","textPreview":"步骤 06","textChars":5,"textLines":1,"bbox":[1097.56,377.93,72.37,24.98]}
+{"kind":"image","id":"im/3ml03yxg","slide":10,"name":"Picture 1","bbox":[-13.37,0,1314.7,728]}
+{"kind":"image","id":"im/21cjadwv","slide":10,"name":"Picture 2","bbox":[55,548.97,1170,67.62]}
+{"kind":"image","id":"im/yhg32xg3","slide":10,"name":"Picture 8","bbox":[113.67,295.98,64,64]}
+{"kind":"image","id":"im/zip4v2ho","slide":10,"name":"Picture 12","bbox":[311.39,295.98,64,64]}
+{"kind":"image","id":"im/0jyl47y9","slide":10,"name":"Picture 16","bbox":[509.11,295.98,64,64]}
+{"kind":"image","id":"im/lk7mxcze","slide":10,"name":"Picture 20","bbox":[706.83,295.98,64,64]}
+{"kind":"image","id":"im/qtw3yxgr","slide":10,"name":"Picture 24","bbox":[904.55,295.98,64,64]}
+{"kind":"image","id":"im/bu54r2hc","slide":10,"name":"Picture 28","bbox":[1102.27,295.98,64,64]}
+{"kind":"image","id":"im/cvyl07yx","slide":10,"name":"Picture 33","bbox":[135.67,317.98,20,20]}
+{"kind":"image","id":"im/dg7mtczi","slide":10,"name":"Picture 34","bbox":[330.89,317.98,25,20]}
+{"kind":"image","id":"im/ap03ahgb","slide":10,"name":"Picture 35","bbox":[529.61,317.98,23,20]}
+{"kind":"image","id":"im/vq943mhw","slide":10,"name":"Picture 36","bbox":[728.83,317.98,20,20]}
+{"kind":"image","id":"im/5wvypkna","slide":10,"name":"Picture 37","bbox":[924.05,317.98,25,20]}
+{"kind":"image","id":"im/4vmxgfmp","slide":10,"name":"Picture 38","bbox":[1124.27,317.98,20,20]}
+{"kind":"image","id":"im/3udgna54","slide":10,"name":"Picture 40","bbox":[0,-18.43,188.32,188.32]}
+{"kind":"image","id":"im/it4fe54j","slide":10,"name":"Picture 42","bbox":[1020,28.75,246.49,163.02]}
+{"kind":"image","id":"im/hsvel0ny","slide":10,"name":"Picture 44","bbox":[134.22,566.29,26.03,26.03]}
+{"kind":"notes","id":"nt/m90b6t0r","slide":10,"text":""}
+{"kind":"slide","id":"sl/jetc3ut0","slide":11,"title":"立即联系 AD Legal，获取咨询并为您的企业商业模式制定合适的解决方案。","textShapes":5}
+{"kind":"textbox","id":"sh/o7ih0r6h","slide":11,"name":"TextBox 6","text":"立即联系 AD Legal，获取咨询并为您的企业商业模式制定合适的解决方案。","textPreview":"立即联系 AD Legal，获取咨询并为您的企业商业模式制定合适的解决方案。","textChars":38,"textLines":1,"bbox":[215,550.02,863.22,25.6]}
+{"kind":"textbox","id":"sh/tsnip0ny","slide":11,"name":"TextBox 19","text":"ADL COUNSEL 有限责任律师事务所","textPreview":"ADL COUNSEL 有限责任律师事务所","textChars":21,"textLines":1,"bbox":[245.1,355.13,806.4,32.31]}
+{"kind":"textbox","id":"sh/l43ilgn2","slide":11,"name":"TextBox 23","text":"www.adlegal.vn","textPreview":"www.adlegal.vn","textChars":14,"textLines":1,"bbox":[415.5,421.78,119,19.39]}
+{"kind":"textbox","id":"sh/p07ixkn6","slide":11,"name":"TextBox 27","text":"counsel@adlegal.vn","textPreview":"counsel@adlegal.vn","textChars":18,"textLines":1,"bbox":[594.5,421.78,146,19.39]}
+{"kind":"textbox","id":"sh/o7axk7m9","slide":11,"name":"TextBox 31","text":"(+84) 969 451 906","textPreview":"(+84) 969 451 906","textChars":17,"textLines":1,"bbox":[800.5,423.78,128.5,19.39]}
+{"kind":"image","id":"im/2p83edsn","slide":11,"name":"Picture 1","bbox":[-8.89,0,1303.11,720]}
+{"kind":"image","id":"im/xgjmdcra","slide":11,"name":"Picture 15","bbox":[215,286,850,231.33]}
+{"kind":"image","id":"im/cfqlk7ap","slide":11,"name":"Picture 17","bbox":[256,395.78,768,45]}
+{"kind":"image","id":"im/behkb294","slide":11,"name":"Picture 21","bbox":[390.5,423.78,15,15]}
+{"kind":"image","id":"im/qd83ixsj","slide":11,"name":"Picture 25","bbox":[569.5,423.78,15,15]}
+{"kind":"image","id":"im/tkf218bq","slide":11,"name":"Picture 29","bbox":[775.5,425.78,15,15]}
+{"kind":"image","id":"im/sj6l83a5","slide":11,"name":"Picture 33","bbox":[1035.96,28.75,230.53,152.47]}
+{"kind":"image","id":"im/wfu5gbut","slide":11,"name":"Picture 35","bbox":[453.05,-11.39,373.89,373.89]}
+{"kind":"notes","id":"nt/jetc3ut0","slide":11,"text":""}

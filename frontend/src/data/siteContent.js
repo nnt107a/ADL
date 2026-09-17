@@ -676,6 +676,12 @@ const en = {
           'Conducted compliance reviews, drafted internal documentation, and completed regulatory filings for a Japanese-invested real estate company in Ho Chi Minh City employing more than 500 personnel.',
           'Provided a full-suite personal data protection compliance program for a Korean-invested financial services company in Ho Chi Minh City.',
         ],
+        brochure: {
+          textBefore: 'Please find more information about AD Legal’s Personal Data Protection Services ',
+          linkText: 'here',
+          textAfter: '.',
+          url: '/data/D%E1%BB%8Bch%20V%E1%BB%A5%20B%E1%BA%A3o%20V%E1%BB%87%20DLCN_EN.pdf',
+        },
       },
       {
         id: 'dispute-resolution',
@@ -725,7 +731,7 @@ const en = {
           'Admitted to the Bar in Vietnam',
           'Certified Data Protection Officer (VnDPO), National Cyber Security Association (NCA)',
         ],
-        languages: ['Vietnamese', 'English'],
+        languages: ['Vietnamese', 'English', 'Chinese'],
         contact: {
           phone: '(+84) 969 451 906',
           email: 'duong.nguyen@adlegal.vn',
@@ -767,6 +773,7 @@ const en = {
           'LL.M. in Economic Law, University of Economics and Law (UEL)',
           'Certificate in Industrial Design Registration Practice',
           'Certificate in Pedagogical Skills for University Lecturers',
+          'Certificate in IP Valuation',
         ],
         languages: ['Vietnamese', 'English'],
         contact: {
@@ -1534,7 +1541,12 @@ vi.data.services = vi.data.services.length ? vi.data.services : en.data.services
       url: '/data/D%E1%BB%8Bch%20V%E1%BB%A5%20T%C6%B0%20V%E1%BA%A5n%20Ph%C3%A1p%20L%C3%BD%20Th%C6%B0%E1%BB%9Dng%20Xuy%C3%AAn_VN.pdf',
     },
     null,
-    null,
+    {
+      textBefore: 'Vui lòng xem thêm thông tin về Dịch vụ bảo vệ dữ liệu cá nhân của AD Legal ',
+      linkText: 'tại đây',
+      textAfter: '.',
+      url: '/data/D%E1%BB%8Bch%20V%E1%BB%A5%20B%E1%BA%A3o%20V%E1%BB%87%20DLCN_VN.pdf',
+    },
     null,
   ][index],
 }));
@@ -1608,7 +1620,7 @@ vi.data.people = vi.data.people.length ? vi.data.people : en.data.people.map((pe
   education: [
     ['Cử nhân Luật Thương mại quốc tế - Đại học Kinh tế - Luật', 'Chứng chỉ hành nghề Luật sư', 'Chứng chỉ Chuyên gia Bảo vệ DLCN (VnDPO) - Hiệp hội An ninh mạng Quốc gia'],
     ['Cử nhân Luật Thương mại quốc tế - Đại học Kinh tế - Luật', 'Chứng chỉ hành nghề Luật sư'],
-    ['Cử nhân Luật Kinh doanh - Đại học Kinh tế - Luật', 'Khóa đào tạo Luật sư (BTP)', 'Thạc sĩ Luật Kinh tế - Đại học Kinh tế - Luật', 'Chứng chỉ xác lập quyền SHTT đối với kiểu dáng công nghiệp', 'Chứng chỉ nghiệp vụ sư phạm cho Giảng viên Đại học'],
+    ['Cử nhân Luật Kinh doanh - Đại học Kinh tế - Luật', 'Khóa đào tạo Luật sư (BTP)', 'Thạc sĩ Luật Kinh tế - Đại học Kinh tế - Luật', 'Chứng chỉ xác lập quyền SHTT đối với kiểu dáng công nghiệp', 'Chứng chỉ nghiệp vụ sư phạm cho Giảng viên Đại học', 'Chứng chỉ Thẩm định giá tài sản trí tuệ'],
     ['Cử nhân Kế toán - Đại học kinh tế TP. HCM', 'Chứng chỉ Kế toán trưởng', 'Chứng chỉ Báo cáo tài chính quốc tế IFRS', 'Chứng chỉ CMA'],
     ['Cử nhân Kế toán - Đại học kinh tế TP. HCM', 'Chứng chỉ Kế toán trưởng'],
     ['Cử nhân Luật Thương mại - Đại học Luật TP. HCM', 'Cử nhân QTKD - Đại học Luật TP. HCM', 'CFA Level I (US)', 'CCHN Phân tích tài chính (UBCKNN)', 'CCHN Môi giới chứng khoán (UBCKNN)'],
@@ -1616,7 +1628,7 @@ vi.data.people = vi.data.people.length ? vi.data.people : en.data.people.map((pe
     ['Kỹ sư Lập trình, Dữ liệu - Đại học KHTN TP. HCM'],
   ][index],
   languages: [
-    ['Tiếng Việt', 'Tiếng Anh'],
+    ['Tiếng Việt', 'Tiếng Anh', 'Tiếng Trung'],
     ['Tiếng Việt', 'Tiếng Anh'],
     ['Tiếng Việt', 'Tiếng Anh'],
     ['Tiếng Việt', 'Tiếng Anh'],
@@ -1764,7 +1776,7 @@ const cn = {
       brochure: {
         textBefore: '請參閱我們的公司簡介：',
         linkText: '點擊此處',
-        url: '/data/Brochure%20AD%20Legal_%20EN.pdf',
+        url: '/data/Brochure%20AD%20Legal_CN.pdf',
       },
       valuesHeading: '我们的核心价值',
       values: [
@@ -2314,7 +2326,12 @@ cn.data.services = cn.data.services.length ? cn.data.services : en.data.services
       url: '/data/D%E1%BB%8Bch%20V%E1%BB%A5%20T%C6%B0%20V%E1%BA%A5n%20Ph%C3%A1p%20L%C3%BD%20Th%C6%B0%E1%BB%9Dng%20Xuy%C3%AAn_CN.pdf',
     },
     null,
-    null,
+    {
+      textBefore: '',
+      linkText: '点击此处',
+      textAfter: '了解更多关于 AD Legal 个人数据保护服务的信息。',
+      url: '/data/D%E1%BB%8Bch%20V%E1%BB%A5%20B%E1%BA%A3o%20V%E1%BB%87%20DLCN_CN.pdf',
+    },
     null,
   ][index],
 }));
@@ -2388,7 +2405,7 @@ cn.data.people = cn.data.people.length ? cn.data.people : en.data.people.map((pe
   education: [
     ['国际商业法法学学士，经济法律大学 (UEL)', '获准在越南担任执业律师', '个人数据保护官 (VnDPO) 认证证书，越南国家网络安全协会'],
     ['国际商业法法学学士，经济法律大学 (UEL)', '获准在越南担任执业律师'],
-    ['经济法法学学士，经济法律大学 (UEL)', '律师培训课程，越南司法学院', '经济法法学硕士，经济法律大学 (UEL)', '工业品外观设计注册实务证书', '高校教师教学技能证书'],
+    ['经济法法学学士，经济法律大学 (UEL)', '律师培训课程，越南司法学院', '经济法法学硕士，经济法律大学 (UEL)', '工业品外观设计注册实务证书', '高校教师教学技能证书', '知识产权资产评估师资格证书'],
     ['会计学学士，胡志明市经济大学', '注册首席会计师', '国际财务报告准则 (IFRS) 证书', '注册管理会计师 (CMA)'],
     ['会计学学士，胡志明市经济大学', '注册首席会计师'],
     ['商业法法学学士，胡志明市法律大学', '工商管理学士 (B.B.A.)，胡志明市法律大学', 'CFA一级', '金融分析师执业证书（越南国家证券委员会）', '证券经纪执业证书（越南国家证券委员会）'],
@@ -2396,7 +2413,7 @@ cn.data.people = cn.data.people.length ? cn.data.people : en.data.people.map((pe
     ['软件工程与数据科学工学学士，胡志明市理科大学 (HCMUS)'],
   ][index],
   languages: [
-    ['越南语', '英语'],
+    ['越南语', '英语', '中文'],
     ['越南语', '英语'],
     ['越南语', '英语'],
     ['越南语', '英语'],
