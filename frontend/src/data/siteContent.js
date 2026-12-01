@@ -53,7 +53,7 @@ const en = {
     company: {
       name: 'ADL COUNSEL FIRM LTD.,',
       license: 'Operating License No.: 79.2026.02.5495/TP/DKHD',
-      address: '428/4 Hoang Ngan Street, Phu Dinh Ward, Ho Chi Minh City',
+      address: 'Floor 12, Citilight Tower, 45 Vo Thi Sau Street, Tan Dinh Ward, Ho Chi Minh City, Vietnam',
       email: 'counsel@adlegal.vn',
       phone: '+84 87 844 7664',
     },
@@ -312,7 +312,7 @@ const en = {
       details: [
         { label: 'General enquiries', value: 'counsel@adlegal.vn', href: 'mailto:counsel@adlegal.vn' },
         { label: 'Phone', value: '+84 878 447 664', href: 'tel:+84878447664' },
-        { label: 'Office', value: '428/4 Hoang Ngan St, Phu Dinh Ward, Ho Chi Minh City, Vietnam' },
+        { label: 'Office', value: 'Floor 12, Citilight Tower, 45 Vo Thi Sau Street, Tan Dinh Ward, Ho Chi Minh City, Vietnam' },
         { label: 'Working hours', value: 'Monday to Friday • 9am to 6pm' },
       ],
       form: {
@@ -936,7 +936,7 @@ const vi = {
     company: {
       name: 'ADL COUNSEL FIRM LTD.,',
       license: 'Giấy phép hoạt động số: 79.2026.02.5495/TP/DKHD',
-      address: '428/4 Hoàng Ngân, Phường Phú Định, Thành phố Hồ Chí Minh, Việt Nam',
+      address: 'Tầng 12, Tòa nhà Citilight, 45 Võ Thị Sáu, Phường Tân Định, Thành phố Hồ Chí Minh, Việt Nam',
       email: 'counsel@adlegal.vn',
       phone: '+84 87 844 7664',
     },
@@ -1176,7 +1176,7 @@ const vi = {
       details: [
         { label: 'Yêu cầu chung', value: 'counsel@adlegal.vn', href: 'mailto:counsel@adlegal.vn' },
         { label: 'Điện thoại', value: '(+84) 878 447 664', href: 'tel:+84878447664' },
-        { label: 'Văn phòng', value: '428/4 Hoàng Ngân, Phường Phú Định, Thành phố Hồ Chí Minh, Việt Nam' },
+        { label: 'Văn phòng', value: 'Tầng 12, Tòa nhà Citilight, 45 Võ Thị Sáu, Phường Tân Định, Thành phố Hồ Chí Minh, Việt Nam' },
         { label: 'Giờ làm việc', value: 'Thứ Hai đến Thứ Sáu • 9h đến 18h' },
       ],
       form: {
@@ -1691,7 +1691,7 @@ const cn = {
     company: {
       name: 'ADL COUNSEL FIRM LTD.,',
       license: '执业许可证编号: 79.2026.02.5495/TP/DKHD',
-      address: '428/4 Hoang Ngan Street, Phu Dinh Ward, Ho Chi Minh City',
+      address: '越南胡志明市 Tan Dinh 坊 Vo Thi Sau 路 45 号 Citilight 大楼 12 楼',
       email: 'counsel@adlegal.vn',
       phone: '+84 87 844 7664',
     },
@@ -1951,7 +1951,7 @@ const cn = {
       details: [
         { label: '业务咨询', value: 'counsel@adlegal.vn', href: 'mailto:counsel@adlegal.vn' },
         { label: '电话', value: '+84 878 447 664', href: 'tel:+84878447664' },
-        { label: '办公室地址', value: '428/4 Hoang Ngan St, Phu Dinh Ward, Ho Chi Minh City, Vietnam' },
+        { label: '办公室地址', value: '越南胡志明市 Tan Dinh 坊 Vo Thi Sau 路 45 号 Citilight 大楼 12 楼' },
         { label: '工作时间', value: '星期一至星期五 • 上午9点至下午6点' },
       ],
       form: {
