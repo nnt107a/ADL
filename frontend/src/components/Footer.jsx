@@ -23,7 +23,14 @@ export default function Footer() {
         <div className="footer-company">
           <p className="footer-company-name">{company.name}</p>
           <p className="footer-company-line">{company.license}</p>
-          <p className="footer-company-line">{company.address}</p>
+          <p className="footer-company-line">
+            {company.address.split('\n').map((line, index) => (
+              <span key={line}>
+                {index > 0 && <br />}
+                {line}
+              </span>
+            ))}
+          </p>
           <p className="footer-company-line">
             <a href={`mailto:${company.email}`}>{company.email}</a>
           </p>
