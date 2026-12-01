@@ -53,7 +53,7 @@ const en = {
     company: {
       name: 'ADL COUNSEL FIRM LTD.,',
       license: 'Operating License No.: 79.2026.02.5495/TP/DKHD',
-      address: 'Floor 12, Citilight Tower, 45 Vo Thi Sau Street, Tan Dinh Ward, Ho Chi Minh City, Vietnam',
+      address: 'Floor 12, Citilight Tower, 45 Vo Thi Sau Street, Tan Dinh Ward,\nHo Chi Minh City, Vietnam',
       email: 'counsel@adlegal.vn',
       phone: '+84 87 844 7664',
     },
@@ -936,7 +936,7 @@ const vi = {
     company: {
       name: 'ADL COUNSEL FIRM LTD.,',
       license: 'Giấy phép hoạt động số: 79.2026.02.5495/TP/DKHD',
-      address: 'Tầng 12, Tòa nhà Citilight, 45 Võ Thị Sáu, Phường Tân Định, Thành phố Hồ Chí Minh, Việt Nam',
+      address: 'Tầng 12, Tòa nhà Citilight, 45 Võ Thị Sáu, Phường Tân Định,\nThành phố Hồ Chí Minh, Việt Nam',
       email: 'counsel@adlegal.vn',
       phone: '+84 87 844 7664',
     },

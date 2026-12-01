@@ -3082,6 +3082,7 @@ th {
   margin: 0;
   font-size: 0.82rem;
   line-height: 1.45;
+  white-space: pre-line;
 }
 
 .footer-note {
