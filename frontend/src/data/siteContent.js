@@ -934,7 +934,7 @@ const vi = {
   footer: {
     note: '© 2026 ADL. Bảo lưu mọi quyền.',
     company: {
-      name: 'ADL COUNSEL FIRM LTD.,',
+      name: 'CÔNG TY LUẬT TNHH ADL COUNSEL,',
       license: 'Giấy phép hoạt động số: 79.2026.02.5495/TP/DKHD',
       address: 'Tầng 12, Tòa nhà Citilight, 45 Võ Thị Sáu, Phường Tân Định,\nThành phố Hồ Chí Minh, Việt Nam',
       email: 'counsel@adlegal.vn',
@@ -1689,7 +1689,7 @@ const cn = {
   footer: {
     note: '© 2026 ADL. 版权所有。',
     company: {
-      name: 'ADL COUNSEL FIRM LTD.,',
+      name: 'ADL 律师事务所有限公司,',
       license: '执业许可证编号: 79.2026.02.5495/TP/DKHD',
       address: '越南胡志明市 Tan Dinh 坊 Vo Thi Sau 路 45 号 Citilight 大楼 12 楼',
       email: 'counsel@adlegal.vn',
